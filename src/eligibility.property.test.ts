@@ -1,7 +1,7 @@
 // Feature: good-service-awards-mcp, Property 1: Eligibility result consistency
 // Feature: good-service-awards-mcp, Property 3: Service years threshold
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { checkEligibility } from "./eligibility.js";
 import type { AwardName, EligibilityInput } from "./types.js";
 
