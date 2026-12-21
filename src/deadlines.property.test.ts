@@ -1,6 +1,6 @@
 // Feature: good-service-awards-mcp, Property 9: Next deadline correctness
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { getNextDeadline } from "./deadlines.js";
 
 /**

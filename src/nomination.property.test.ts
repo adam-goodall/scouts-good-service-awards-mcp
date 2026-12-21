@@ -1,6 +1,6 @@
 // Feature: good-service-awards-mcp, Property 8: Whitespace-only field rejection
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { validateNominationForm } from "./nomination.js";
 import type { NominationInput } from "./types.js";
 

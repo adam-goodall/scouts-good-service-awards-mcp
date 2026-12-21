@@ -1,6 +1,6 @@
 // Feature: good-service-awards-mcp, Property 4: Award progression validation
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { isValidProgression } from "./awards.js";
 import type { AwardName } from "./types.js";
 
