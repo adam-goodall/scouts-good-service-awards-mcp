@@ -1,6 +1,6 @@
 // Feature: nomination-form-writer, Property 4: Sample nomination completeness
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { getSampleCitations } from "./sample-citations.js";
 
 /**

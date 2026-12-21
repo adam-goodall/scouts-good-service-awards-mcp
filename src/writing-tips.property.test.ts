@@ -1,6 +1,6 @@
 // Feature: nomination-form-writer, Property 5: Award-specific writing tips availability
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { getWritingTips } from "./writing-tips.js";
 import type { AwardName } from "./types.js";
 

@@ -1,7 +1,7 @@
 // Feature: nomination-form-writer, Property 1: Section completeness
 // Feature: nomination-form-writer, Property 2: Award-specific guidance availability
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { getNominationGuidance } from "./nomination-guidance.js";
 import type { AwardName } from "./types.js";
 
